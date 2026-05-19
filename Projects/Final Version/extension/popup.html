@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zero-Click Defender</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Zero-Click Defender</h1>
+      <div id="status-badge" class="badge">Checking...</div>
+    </header>
+
+    <main>
+      <div class="risk-display">
+        <div id="shield-icon" class="shield">🛡️</div>
+        <h2 id="domain-name">example.com</h2>
+        <p id="risk-score-container">Risk Score: <span id="risk-score">--</span></p>
+      </div>
+
+      <div class="details">
+        <h3>Analysis</h3>
+        <ul id="reasons-list">
+          <li>Waiting for analysis...</li>
+        </ul>
+      </div>
+
+      <div class="actions">
+        <button id="scan-btn" class="primary-btn">Scan Now</button>
+      </div>
+      
+      <div class="settings">
+          <label>
+              <input type="checkbox" id="auto-scan-toggle" checked> Auto-Scan
+          </label>
+      </div>
+    </main>
+  </div>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
